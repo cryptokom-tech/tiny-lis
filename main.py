@@ -5,6 +5,7 @@ i=map(int,open('/input/'+d).read().split())
 f=open('/output/'+d[:-2]+'out','w')
 for _ in[0]*next(i):
  a=[]
- for _ in[0]*next(i):
-  j=bisect_left(a,x:=next(i));a[j:j+1]=x,
+ n=next(i)
+ while n:
+  n-=1;j=bisect_left(a,x:=next(i));a[j:j+1]=x,
  print(len(a),file=f)
